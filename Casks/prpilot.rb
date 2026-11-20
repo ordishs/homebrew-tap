@@ -1,6 +1,6 @@
 cask "prpilot" do
-  version "0.17.1"
-  sha256 "46999471e2ee0c46d12dfb880581f14524ed30597ea171a023444d53ea7850d8"
+  version "0.17.2"
+  sha256 "85a1f87d55e6130d3e18ff3ba798789999c251216b86834d5645cb98d6f19f15"
 
   url "https://github.com/ordishs/PRPilot/releases/download/v#{version}/PRPilot-#{version}.dmg"
   name "PR Pilot"
