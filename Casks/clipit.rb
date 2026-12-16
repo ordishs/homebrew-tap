@@ -1,6 +1,6 @@
 cask "clipit" do
-  version "1.0.1"
-  sha256 "95dd50f94be87ec803681ec89db9884112cc672bd8752bea212f02aa4989fc45"
+  version "1.1.0"
+  sha256 "41a8e2609e434cbf8cd72602676ad97b2de24c45c5fa82ec689c0e81c30c2b40"
 
   url "https://github.com/ordishs/clipit/releases/download/v#{version}/ClipIt-#{version}.zip"
   name "ClipIt"
